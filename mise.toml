@@ -1,3 +1,8 @@
 [tools]
 node = "26"
 pnpm = '12'
+zizmor = "1"
+
+[tasks.zizmor]
+description = "Audit GitHub Actions workflows"
+run = "zizmor .github/workflows"
