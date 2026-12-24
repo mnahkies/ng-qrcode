@@ -5,22 +5,25 @@
   "projects": {
     "ng-qrcode": {
       "root": "projects/ng-qrcode",
-      "sourceRoot": "projects/ng-qrcode/src",
+      "sourceRoot": "projects/ng-qrcode",
       "projectType": "library",
       "prefix": "qr-code",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/ng-qrcode/tsconfig.lib.json",
-            "project": "projects/ng-qrcode/ng-package.json"
+            "outputPath": "dist/ng-qrcode",
+            "allowedNonPeerDependencies": [
+              "qrcode"
+            ]
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/ng-qrcode/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/ng-qrcode/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
