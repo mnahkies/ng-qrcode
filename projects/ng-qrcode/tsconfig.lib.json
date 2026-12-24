@@ -16,7 +16,7 @@
     "enableResourceInlining": true
   },
   "include": [
-    "./src/**/*.ts"
+    "**/*.ts"
   ],
   "exclude": [
     "./src/test.ts",

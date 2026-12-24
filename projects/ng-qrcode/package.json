@@ -3,6 +3,9 @@
   "description": "Simple AOT compatible QR code generator for your Angular project.",
   "version": "22.0.0",
   "license": "MIT",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "author": {
     "name": "Michael Nahkies",
     "email": "support@nahkies.co.nz"
